@@ -1,0 +1,38 @@
+[
+  {
+    "name": "hyaluronic acid",
+    "type": "humectant",
+    "function": "attracts and retains moisture",
+    "benefits": ["hydration", "plumping", "moisture retention"],
+    "skin_types": ["all"],
+    "concentration": "0.1-2%",
+    "compatibility": ["vitamin c", "niacinamide", "peptides"],
+    "avoid_with": [],
+    "safety": "excellent",
+    "products": ["serums", "moisturizers", "cleansers"]
+  },
+  {
+    "name": "retinol",
+    "type": "retinoid",
+    "function": "increases cell turnover, stimulates collagen",
+    "benefits": ["anti-aging", "acne treatment", "texture improvement"],
+    "skin_types": ["oily", "combination", "normal"],
+    "concentration": "0.01-1%",
+    "compatibility": ["peptides", "ceramides", "niacinamide"],
+    "avoid_with": ["vitamin c", "aha/bha", "benzoyl peroxide"],
+    "safety": "caution - can cause irritation",
+    "products": ["serums", "creams", "treatments"]
+  },
+  {
+    "name": "niacinamide",
+    "type": "vitamin b3",
+    "function": "improves barrier function, regulates oil",
+    "benefits": ["oil control", "pore refinement", "redness reduction"],
+    "skin_types": ["all"],
+    "concentration": "2-10%",
+    "compatibility": ["most ingredients"],
+    "avoid_with": ["vitamin c (at high concentrations)"],
+    "safety": "excellent",
+    "products": ["serums", "moisturizers", "toners"]
+  }
+]

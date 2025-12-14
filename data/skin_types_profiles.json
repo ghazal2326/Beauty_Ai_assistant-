@@ -1,0 +1,29 @@
+[
+  {
+    "type": "dry",
+    "characteristics": "Tight feeling, flakiness, rough texture",
+    "concerns": ["dehydration", "flakiness", "sensitivity", "fine lines"],
+    "recommended_ingredients": ["hyaluronic acid", "ceramides", "squalane", "glycerin"],
+    "avoid_ingredients": ["alcohol", "fragrance", "strong detergents"],
+    "routine_tips": "Use cream cleansers, avoid hot water, layer hydration",
+    "product_recommendations": ["cream cleansers", "hydrating serums", "rich moisturizers"]
+  },
+  {
+    "type": "oily",
+    "characteristics": "Shiny appearance, enlarged pores, prone to acne",
+    "concerns": ["excess oil", "acne", "large pores", "blackheads"],
+    "recommended_ingredients": ["niacinamide", "salicylic acid", "zinc", "retinol"],
+    "avoid_ingredients": ["heavy oils", "comedogenic ingredients"],
+    "routine_tips": "Use gel cleansers, oil-free products, regular exfoliation",
+    "product_recommendations": ["gel cleansers", "oil-free moisturizers", "clay masks"]
+  },
+  {
+    "type": "combination",
+    "characteristics": "Oily T-zone, dry cheeks",
+    "concerns": ["uneven texture", "both dryness and oiliness", "pores in T-zone"],
+    "recommended_ingredients": ["hyaluronic acid", "niacinamide", "aha", "centella asiatica"],
+    "avoid_ingredients": ["extremely drying or heavy products"],
+    "routine_tips": "Zone treatment, use different products for different areas",
+    "product_recommendations": ["balancing toners", "lightweight serums", "gel-cream moisturizers"]
+  }
+]

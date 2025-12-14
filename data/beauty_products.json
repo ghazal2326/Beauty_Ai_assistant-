@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "CeraVe Hydrating Facial Cleanser",
+    "brand": "CeraVe",
+    "category": "cleanser",
+    "skin_type": ["dry", "sensitive", "normal"],
+    "ingredients": ["ceramides", "hyaluronic acid", "glycerin"],
+    "benefits": ["hydrates", "restores skin barrier", "gentle cleansing"],
+    "price": 14.99,
+    "size": "16 oz",
+    "rating": 4.7,
+    "reviews": 12450,
+    "cruelty_free": true,
+    "vegan": false,
+    "best_for": ["dry skin", "sensitive skin", "barrier repair"]
+  },
+  {
+    "id": 2,
+    "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+    "brand": "The Ordinary",
+    "category": "serum",
+    "skin_type": ["oily", "combination", "acne-prone"],
+    "ingredients": ["niacinamide", "zinc pca"],
+    "benefits": ["oil control", "pore refinement", "blemish reduction"],
+    "price": 5.90,
+    "size": "30 ml",
+    "rating": 4.5,
+    "reviews": 8920,
+    "cruelty_free": true,
+    "vegan": true,
+    "best_for": ["oily skin", "acne", "large pores"]
+  },
+  {
+    "id": 3,
+    "name": "La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60",
+    "brand": "La Roche-Posay",
+    "category": "sunscreen",
+    "skin_type": ["all"],
+    "ingredients": ["avobenzone", "homosalate", "octisalate", "octocrylene"],
+    "benefits": ["broad spectrum protection", "water resistant", "non-greasy"],
+    "price": 36.99,
+    "size": "5.0 fl oz",
+    "rating": 4.6,
+    "reviews": 7450,
+    "cruelty_free": false,
+    "vegan": false,
+    "best_for": ["daily sun protection", "sensitive skin", "outdoor activities"]
+  }
+]

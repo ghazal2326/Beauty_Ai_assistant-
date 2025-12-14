@@ -1,0 +1,9 @@
+[project]
+name = "beauty-ai-assistant"
+version = "0.1.0"
+dependencies = [
+    "anthropic>=0.75.0",
+    "fastapi>=0.124.4",
+    "python-multipart>=0.0.20",
+    "uvicorn[standard]>=0.38.0",
+]
